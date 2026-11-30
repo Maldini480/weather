@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>Погода</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Введите город..." value="Бишкек">
+            <button id="search-btn">Найти</button>
+        </div>
+
+        <div id="result" class="weather-info hidden">
+            <h2 id="city-name">Город</h2>
+            <div class="temp-display">
+                <span id="temp">0</span><span class="unit">°C</span>
+            </div>
+            <p id="description">Описание</p>
+            <img id="weather-icon" src="" alt="Иконка погоды">
+        </div>
+
+        <div id="error-message" class="error hidden">
+            Город не найден. Попробуйте еще раз.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

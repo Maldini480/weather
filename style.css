@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f3f4f6; /* Мягкий светло-серый фон */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px; /* Скругленные углы карточки */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Легкая тень */
+    border: 1px solid #e5e7eb; /* Тонкая рамка */
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    color: #111;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px; /* Скругление поля ввода */
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #2563eb; /* Синяя рамка при клике */
+}
+
+button {
+    padding: 10px 16px;
+    background-color: #1f2937; /* Темно-серый (почти черный) цвет кнопки */
+    color: white;
+    border: none;
+    border-radius: 8px; /* Скругление кнопки */
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #111827;
+}
+
+.weather-info {
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #6b7280; /* Серый цвет для города */
+}
+
+.temp-display {
+    font-size: 56px;
+    font-weight: 700;
+    color: #2563eb; /* Синий цвет для температуры */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    line-height: 1;
+}
+
+.unit {
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+#description {
+    text-transform: capitalize;
+    color: #6b7280;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+#weather-icon {
+    width: 80px;
+    height: 80px;
+    margin-top: 5px;
+}
+
+.error {
+    color: #ef4444;
+    font-size: 14px;
+    margin-top: 20px;
+}
