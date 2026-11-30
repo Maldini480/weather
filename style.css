@@ -6,7 +6,7 @@
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background-color: #f3f4f6; /* Мягкий светло-серый фон */
+    background-color: #f3f4f6;
     color: #333;
     display: flex;
     justify-content: center;
@@ -17,9 +17,9 @@ body {
 .app-container {
     background: #ffffff;
     padding: 30px;
-    border-radius: 16px; /* Скругленные углы карточки */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Легкая тень */
-    border: 1px solid #e5e7eb; /* Тонкая рамка */
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
     width: 100%;
     max-width: 360px;
     text-align: center;
@@ -43,22 +43,22 @@ input {
     flex: 1;
     padding: 10px 12px;
     border: 1px solid #d1d5db;
-    border-radius: 8px; /* Скругление поля ввода */
+    border-radius: 8px;
     font-size: 14px;
     outline: none;
     transition: border-color 0.2s;
 }
 
 input:focus {
-    border-color: #2563eb; /* Синяя рамка при клике */
+    border-color: #2563eb;
 }
 
 button {
     padding: 10px 16px;
-    background-color: #1f2937; /* Темно-серый (почти черный) цвет кнопки */
+    background-color: #1f2937;
     color: white;
     border: none;
-    border-radius: 8px; /* Скругление кнопки */
+    border-radius: 8px;
     font-size: 14px;
     font-weight: 500;
     cursor: pointer;
@@ -81,13 +81,13 @@ h2 {
     font-size: 18px;
     font-weight: 500;
     margin-bottom: 10px;
-    color: #6b7280; /* Серый цвет для города */
+    color: #6b7280;
 }
 
 .temp-display {
     font-size: 56px;
     font-weight: 700;
-    color: #2563eb; /* Синий цвет для температуры */
+    color: #2563eb;
     display: flex;
     justify-content: center;
     align-items: flex-start;
@@ -117,4 +117,31 @@ h2 {
     color: #ef4444;
     font-size: 14px;
     margin-top: 20px;
+}
+
+/* АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ */
+@media (max-width: 480px) {
+    .app-container {
+        padding: 20px;
+        margin: 10px;
+        max-width: 100%;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+    
+    .temp-display {
+        font-size: 48px;
+    }
+    
+    /* Поле и кнопка встают в колонку */
+    .search-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    button {
+        width: 100%;
+    }
 }
