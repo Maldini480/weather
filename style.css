@@ -107,10 +107,18 @@ h2 {
     margin: 10px 0;
 }
 
+/* ТУТ ТОЛЬКО ПАРЯЩЕЕ ОБЛАКО */
 #weather-icon {
     width: 80px;
     height: 80px;
     margin-top: 5px;
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
 }
 
 .error {
@@ -135,7 +143,6 @@ h2 {
         font-size: 48px;
     }
     
-    /* Поле и кнопка встают в колонку */
     .search-box {
         flex-direction: column;
         gap: 10px;
