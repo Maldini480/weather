@@ -95,11 +95,11 @@ h2 {
 }
 
 .unit {
-    font-size: 24px;
-    font-weight: 500;
+    font-size: 56px;
+    font-weight: 600;
     margin-top: 6px;
+    font-family: Arial, sans-serif;
 }
-
 #description {
     text-transform: capitalize;
     color: #6b7280;
@@ -107,7 +107,6 @@ h2 {
     margin: 10px 0;
 }
 
-/* ТУТ ТОЛЬКО ПАРЯЩЕЕ ОБЛАКО */
 #weather-icon {
     width: 80px;
     height: 80px;
@@ -127,7 +126,6 @@ h2 {
     margin-top: 20px;
 }
 
-/* АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ */
 @media (max-width: 480px) {
     .app-container {
         padding: 20px;
@@ -141,6 +139,10 @@ h2 {
     
     .temp-display {
         font-size: 48px;
+    }
+    
+    .unit {
+        font-size: 48px; /* На телефоне тоже делаем одинаковым */
     }
     
     .search-box {
